@@ -13,16 +13,22 @@ repositories {
 
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-web'
-    implementation group: 'org.springframework.boot', name: 'spring-boot-starter-data-jpa', version: '3.5.10'
-    testImplementation group: 'org.springframework.boot', name: 'spring-boot-starter-test', version: '3.5.10'
-    implementation 'org.postgresql:postgresql'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa:3.5.10'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa:3.5.10'
+    implementation 'org.springframework.boot:spring-boot-starter-security'
 
+    implementation 'io.jsonwebtoken:jjwt-api:0.12.6'
+    runtimeOnly 'io.jsonwebtoken:jjwt-impl:0.12.6'
+    runtimeOnly 'io.jsonwebtoken:jjwt-jackson:0.12.6'
+
+    implementation 'org.postgresql:postgresql'
     runtimeOnly group: 'com.h2database', name: 'h2', version: '2.4.240'
 
     compileOnly 'org.projectlombok:lombok:1.18.34'
     annotationProcessor 'org.projectlombok:lombok:1.18.34'
     implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.0'
 
+    testImplementation group: 'org.springframework.boot', name: 'spring-boot-starter-test', version: '3.5.10'
     testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
