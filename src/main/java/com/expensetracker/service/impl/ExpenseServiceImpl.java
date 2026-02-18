@@ -3,6 +3,7 @@ package com.expensetracker.service.impl;
 import com.expensetracker.model.Expense;
 import com.expensetracker.service.ExpenseService;
 import com.expensetracker.utils.ExpenseDataLoader;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Service;
 
 import java.util.Comparator;
@@ -11,6 +12,7 @@ import java.util.Optional;
 import java.util.concurrent.atomic.AtomicLong;
 
 @Service
+@Profile("json")
 public class ExpenseServiceImpl implements ExpenseService {
     //private static final AtomicLong idCounter =
     //       new AtomicLong(

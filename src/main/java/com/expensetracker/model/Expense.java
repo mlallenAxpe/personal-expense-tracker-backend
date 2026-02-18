@@ -1,24 +1,31 @@
 package com.expensetracker.model;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
 import lombok.Data;
 import lombok.RequiredArgsConstructor;
 
 @Data
-@RequiredArgsConstructor
+//@RequiredArgsConstructor
+@Entity
 public class Expense {
-    @JsonProperty("id")
+    @Id
+    @GeneratedValue(strategy=GenerationType.IDENTITY)
+    //@JsonProperty("id")
     private Long id;
-    @JsonProperty("expenseType")
+    //@JsonProperty("expenseType")
     private Integer expenseType;
-    @JsonProperty("date")
+    //@JsonProperty("date")
     private String date;
-    @JsonProperty("amount")
+    //@JsonProperty("amount")
     private double amount;
-    @JsonProperty("category")
+    //@JsonProperty("category")
     private String category;
-    @JsonProperty("account")
+    //@JsonProperty("account")
     private String account;
-    @JsonProperty("note")
+    //@JsonProperty("note")
     private String note;
 }
