@@ -16,7 +16,8 @@ public class Main implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        List<Expense> expenses = ExpenseDataLoader.getExpenses();
-        expenses.forEach(System.out::println);
+//        List<Expense> expenses = ExpenseDataLoader.getExpenses();
+//        expenses.forEach(System.out::println);
+        System.out.println("Everything's ready!");
     }
 }

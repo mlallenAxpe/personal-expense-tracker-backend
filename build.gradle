@@ -15,6 +15,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-web'
     implementation group: 'org.springframework.boot', name: 'spring-boot-starter-data-jpa', version: '3.5.10'
     testImplementation group: 'org.springframework.boot', name: 'spring-boot-starter-test', version: '3.5.10'
+    implementation 'org.postgresql:postgresql'
 
     runtimeOnly group: 'com.h2database', name: 'h2', version: '2.4.240'
 

@@ -5,10 +5,10 @@ spring:
   profiles:
     active: db
   datasource:
-    url: jdbc:h2:mem:expensedb;DB_CLOSE_DELAY=-1 #Ensures that DB doesn't shut down immediately after connection shuts down
-    driver-class-name: org.h2.Driver
-    username: sa
-    password:
+    url: jdbc:postgresql://ep-royal-breeze-agim6yjs-pooler.c-2.eu-central-1.aws.neon.tech/expensesdb?sslmode=require&channel_binding=require
+    driver-class-name: org.postgresql.Driver
+    username: neondb_owner
+    password: npg_uS1x2UHtAvOR
     platform: h2
   h2:
     console:
@@ -17,4 +17,4 @@ spring:
     hibernate:
       ddl-auto: update  # Automatically update the database schema
     show-sql: true  # Show SQL queries in the logs
-    database-platform: org.hibernate.dialect.H2Dialect
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
