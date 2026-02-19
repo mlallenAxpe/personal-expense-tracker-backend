@@ -5,6 +5,8 @@ import com.expensetracker.repository.AppUserRepository;
 import com.expensetracker.service.UserService;
 import org.springframework.stereotype.Service;
 
+import java.util.Optional;
+
 @Service
 public class UserServiceImpl implements UserService {
 
@@ -14,7 +16,6 @@ public class UserServiceImpl implements UserService {
         this.appUserRepository = appUserRepository;
     }
 
-
     @Override
     public AppUser saveUser(AppUser user) {
         return appUserRepository.save(user);
@@ -23,5 +24,10 @@ public class UserServiceImpl implements UserService {
     @Override
     public AppUser findByUsername(String username) {
         return appUserRepository.findByUsername(username).orElse(null);
+    }
+
+    @Override
+    public Optional<AppUser> findUserById(Long userId) {
+        return appUserRepository.findById(userId);
     }
 }
