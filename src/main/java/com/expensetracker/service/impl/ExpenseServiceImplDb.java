@@ -1,9 +1,8 @@
 package com.expensetracker.service.impl;
 
-import com.expensetracker.ExpenseRepository;
+import com.expensetracker.repository.ExpenseRepository;
 import com.expensetracker.model.Expense;
 import com.expensetracker.service.ExpenseService;
-import org.springframework.context.annotation.Primary;
 import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Service;
 

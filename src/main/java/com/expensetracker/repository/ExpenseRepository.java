@@ -1,4 +1,4 @@
-package com.expensetracker;
+package com.expensetracker.repository;
 
 import com.expensetracker.model.Expense;
 import org.springframework.data.jpa.repository.JpaRepository;
