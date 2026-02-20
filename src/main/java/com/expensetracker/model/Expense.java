@@ -12,21 +12,21 @@ import lombok.RequiredArgsConstructor;
 public class Expense {
     @Id
     @GeneratedValue(strategy=GenerationType.IDENTITY)
-    //@JsonProperty("id")
-    private Long id;
-    //@JsonProperty("expenseType")
+    @JsonProperty("id")
+    private Long id = null;
+    @JsonProperty("expenseType")
     private Integer expenseType;
-    //@JsonProperty("date")
+    @JsonProperty("date")
     private String date;
-    //@JsonProperty("amount")
+    @JsonProperty("amount")
     private double amount;
-    //@JsonProperty("category")
+    @JsonProperty("category")
     private String category;
-    //@JsonProperty("account")
+    @JsonProperty("account")
     private String account;
-    //@JsonProperty("note")
+    @JsonProperty("note")
     private String note;
-    //@JsonProperty("user")
+    @JsonProperty("user")
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "user_id")
     @JsonIgnore

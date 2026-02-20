@@ -68,7 +68,7 @@ public class ExpenseServiceImpl implements ExpenseService {
 
     @Override
     public Expense addExpense(Expense expense, Long userId) throws RuntimeException {
-        Optional<AppUser> userOptional = userService.findUserById(userId);
+        Optional<AppUser> userOptional = userService.findById(userId);
         if(userOptional.isPresent()) {
             AppUser user = userOptional.get();
             expense.setUser(user);

@@ -1,7 +1,7 @@
 package com.expensetracker.service.impl;
 
 import com.expensetracker.model.AppUser;
-import com.expensetracker.repository.AppUserRepository;
+import com.expensetracker.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.User;
@@ -15,10 +15,10 @@ import java.util.Collections;
 @Service
 public class UserDetailsServiceImpl implements UserDetailsService {
     @Autowired
-    private AppUserRepository appUserRepository;
+    private UserRepository userRepository;
     @Override
     public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
-        AppUser appUser = appUserRepository.findByUsername(username).orElseThrow(
+        AppUser appUser = userRepository.findByUsername(username).orElseThrow(
                 () -> new UsernameNotFoundException("User not found")
         );
         SimpleGrantedAuthority authority = new SimpleGrantedAuthority("ROLE_" + appUser.getRole().name());
